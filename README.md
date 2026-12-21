@@ -42,7 +42,18 @@ GPU 없이 CPU에서 몇 초 안에 끝납니다. 실행하면 방법(A·B·C)�
 - 테스트 정답 수 / 517
 - 정확도
 
+### 4장 조건 실험 (영상용)
+
+```bash
+python four_image_experiment.py
+```
+
+한 번에 4장만 처리한다고 가정하고, 같은 초기 가중치에서 처음 32장만 실행합니다.
+`optimizer.step()` 실행 횟수와 A 대비 첫 번째 Linear 층 가중치 최대 차이를 과학적 표기법으로 출력합니다.
+묶음 수(`NUM_CHUNKS`)와 손실을 나누는 값(`LOSS_DIVISOR`)은 파일 위쪽에 있습니다.
+
 ## 파일
 
 - `abc_experiment.py`: A·B·C 실험 코드
+- `four_image_experiment.py`: 4장 조건 실험 코드
 - `requirements.txt`: 필요한 패키지 목록
